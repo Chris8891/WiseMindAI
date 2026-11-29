@@ -48,7 +48,7 @@ WiseMindAI 的核心价值：
 体验反馈：[立即反馈](https://w7q6cydpxa.feishu.cn/share/base/form/shrcnTFwiRlzAB6bjOzwcSCS3zf)
 
 你也可以添加 WiseMindAI 飞书交流群：
-<img width="50%"  alt="feishu"  src="https://github.com/user-attachments/assets/3dd3d7ee-8442-4465-8f5f-90ab9687f8d5" />
+<img width="50%"  alt="feishu"  src="https://github.com/user-attachments/assets/1c52a4c3-acfd-46dc-b66f-23f258a24a85" />
 
 
 添加微信，加入微信交流群：
