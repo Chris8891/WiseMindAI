@@ -15,7 +15,9 @@ WiseMindAI 不是把 AI 能力零散塞进很多页面里，而是按真实使�
 3. **加工知识**：通过 AI 工作台、单文档对话、知识库对话、AI 搜索和翻译等能力继续理解内容。
 4. **知识复盘输出**：用 AI 考试和学习统计检查掌握情况，再输出为笔记、海报、信息图或其他分享成果。
 
-<img width="2956" height="1756" alt="docs-2" src="https://github.com/user-attachments/assets/dfa380f3-db13-4b99-aaf8-3cb86234b563" />
+<img width="2912" height="1728" alt="home" src="https://github.com/user-attachments/assets/caac9405-7b8f-46c4-afe5-aa44c000ebfd" />
+
+<img width="3102" height="1956" alt="base-docs" src="https://github.com/user-attachments/assets/85ff7ce4-483b-4f89-9965-29e9f85e6efc" />
 
 ## 2. 当前核心模块
 
